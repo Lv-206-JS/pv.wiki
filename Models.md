@@ -1,62 +1,61 @@
 Project
-* id (number)
-* name (string)
-* description (string)
-* author (string)
-* startDate (date)
-* createDate (date)
-* modifiedDate (date)
-* milestones [
+* id: (number),
+* name: (string),
+* description: (string),
+* author: (string),
+* startDate: (date),
+* createDate: (date),
+* modifiedDate: (date),
+* milestones: [
     {
-        name, (string)
-        date (date)
+        name: (string),
+        date: (date)
     }
-]
-* settings {
-    dayDuration (number),
-    weekend [0,6],
-    icon (.svg)
+],
+* settings: {
+    dayDuration: (number),
+    weekend: [0,6],
+    icon: (.svg)
    }
-]
-+ calendar (string)
++ calendar: (string)
 
 Task
-* projectId (Foreign key)
-* name (string)
-* description (string)
-* estimateTime (number (people hours))
-* resource (string)
-* dependsOn [
-    { taskId,
-      type
+* projectId: (FK),
+* name: (string),
+* description: (string),
+* estimateTime: (number),
+* resource: (string),
+* dependsOn: [
+    { taskId: (number),
+      type: (string)
     }
-]
-* attachments [
+],
+* attachments: [
     {
-     attachmentId (number),
-     fileName (string), 
+         attachmentId: (number),
+         fileName: (string)
     }
-]
-+ optional progress (number - %)
+],
++ optional progress: (number)
 
-# FileAttachment [
+FileAttachment [
    {
-   attachmentId (FK),
-   path (string)
+       attachmentId: (FK),
+       path: (string)
    }
 ]
 
 User
-* firstname (string)
-* lastname (string)
-* email (string)
-* password (string)
+* firstname: (string),
+* lastname: (string),
+* email: (string),
+* password: (string)
 
 Ownership
-* projectId (FK)
-* userId (FK)
-* type: "owner/reader" (string)
+* projectId: (FK),
+* userId: (FK),
+* type: (string)
 
 Sessions
-* sessionId (number)
-* userId (number)
+* sessionId: (number),
+* userId: (number)
