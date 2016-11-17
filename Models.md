@@ -11,7 +11,7 @@ Projects
 * modifiedDate: (date),
 * milestones: [ { name: (string), date: (date) } ],
 * settings: { dayDuration: (number), weekend: [0,6], icon: (svg) }
-* tasks:
+* tasks: [{
 * * taskId: (id),
 * * projectId: (FK),
 * * name: (string),
@@ -19,8 +19,8 @@ Projects
 * * estimateTime: (number),
 * * resource: (string),
 * * dependsOn: [ { taskId: (number), type: (string) } ],
-* * attachments: [ { attachmentId: (number), fileName: (string), mimetype: (string) } ],
-}
+* * attachments: [ { attachmentId: (number), fileName: (string), mimetype: (string) } ]
+}]
 ]
 FileAttachments 
 [ 
