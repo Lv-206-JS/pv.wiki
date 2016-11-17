@@ -1,4 +1,4 @@
-# Project
+Project
 * id (number)
 * name (string)
 * description (string)
@@ -18,9 +18,9 @@
     icon (.svg)
    }
 ]
-(+) calendar "name" (string)
++ calendar (string)
 
-# Task
+Task
 * projectId (Foreign key)
 * name (string)
 * description (string)
@@ -46,17 +46,17 @@
    }
 ]
 
-# User
+User
 * firstname (string)
 * lastname (string)
 * email (string)
 * password (string)
 
-# Ownership
+Ownership
 * projectId (FK)
 * userId (FK)
 * type: "owner/reader" (string)
 
-# Sessions
+Sessions
 * sessionId (number)
 * userId (number)
