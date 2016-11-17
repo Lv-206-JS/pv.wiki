@@ -1,61 +1,80 @@
-Project
-* id: (number),
-* name: (string),
-* description: (string),
-* author: (string),
-* startDate: (date),
-* createDate: (date),
-* modifiedDate: (date),
-* milestones: [
+var Projects = [
     {
+        id: (number),
+        idCounter: (counter),
         name: (string),
-        date: (date)
+        description: (string),
+        author: (string),
+        startDate: (date),
+        createDate: (date),
+        modifiedDate: (date),
+        milestones: [
+            {
+                name: (string),
+                date: (date)
+            }
+        ],
+        settings: {
+            dayDuration: (number),
+            weekend: [0,6],
+            icon: (svg)
+        },
+        tasks: [
+            {
+                taskId: (id),
+                projectId: (FK),
+                name: (string),
+                description: (string),
+                estimateTime: (number),
+                resource: (string),
+                dependsOn: [
+                    {
+                        taskId: (number),
+                        type: (string)
+                    }
+                ],
+                attachments: [
+                    {
+                        attachmentId: (number),
+                        fileName: (string),
+                        mimetype: (string)
+                    }
+                ]
+            }
+        ]
     }
-],
-* settings: {
-    dayDuration: (number),
-    weekend: [0,6],
-    icon: (.svg)
-   }
-+ calendar: (string)
+];
 
-Task
-* projectId: (FK),
-* name: (string),
-* description: (string),
-* estimateTime: (number),
-* resource: (string),
-* dependsOn: [
-    { taskId: (number),
-      type: (string)
-    }
-],
-* attachments: [
+var FileAttachment = [
     {
-         attachmentId: (number),
-         fileName: (string)
+        attachmentId: giud (FK),
+        fileName: (name),
+        relativePath: (string),
+        mimetype: (string)
     }
-],
-+ optional progress: (number)
+];
 
-FileAttachment [
-   {
-       attachmentId: (FK),
-       path: (string)
-   }
-]
+var Users = [
+    {
+        userId: (number),
+        firstname: (string),
+        lastname: (string),
+        email: (string),
+        password: (string)
+    }
+];
 
-User
-* firstname: (string),
-* lastname: (string),
-* email: (string),
-* password: (string)
+var Ownerships = [
+    {
+        projectId: (FK),
+        userId: (FK),
+        role: (string)
+    }
+];
 
-Ownership
-* projectId: (FK),
-* userId: (FK),
-* type: (string)
-
-Sessions
-* sessionId: (number),
-* userId: (number)
+var Sessions = [
+    {
+        sessionToken: (number),
+        userId: (FK)
+    }
+];
