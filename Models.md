@@ -1,6 +1,4 @@
 Projects
-[
-{
 * id: (number),
 * idCounter: (counter),
 * name: (string),
@@ -18,43 +16,29 @@ Projects
 * * description: (string),
 * * estimateTime: (number),
 * * resource: (string),
-* * dependsOn: [ { taskId: (number), type: (string) } ],
+* * dependsOn: [ { taskId: (number), type: (enum) } ],
 * * attachments: [ { attachmentId: (number), fileName: (string), mimetype: (string) } ]
 }]
-]
-FileAttachments 
-[ 
-{ 
+
+
+FileAttachments  
 * attachmentId: (FK), 
 * fileName: (name),
 * relativePath: (string),
 * mimetype: (string) 
-} 
-]
 
 Users
-[
-{
+* userId,
 * firstname: (string),
 * lastname: (string),
 * email: (string),
 * password: (string)
-}
-]
 
 Ownerships
-[
-{
 * projectId: (FK),
 * userId: (FK),
 * role: (string)
-}
-]
 
 Sessions
-[
-{
 * sessionId: (number),
 * userId: (number)
-}
-]
